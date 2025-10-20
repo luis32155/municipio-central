@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: citizens-service
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/citizensdb
+    username: citizens
+    password: citizens
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+server:
+  port: 0

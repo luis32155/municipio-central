@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: documents-service
+  config:
+    import: "optional:configserver:"

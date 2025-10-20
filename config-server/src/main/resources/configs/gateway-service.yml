@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    gateway:
+      routes:
+        - id: records
+          uri: lb://records-service
+          predicates: [ Path=/api/records/** ]
+        - id: citizens
+          uri: lb://citizens-service
+          predicates: [ Path=/api/citizens/** ]
+        - id: documents
+          uri: lb://documents-service
+          predicates: [ Path=/api/documents/** ]
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+server:
+  port: 8080

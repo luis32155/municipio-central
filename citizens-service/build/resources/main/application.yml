@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: citizens-service
+server:
+  port: 8080

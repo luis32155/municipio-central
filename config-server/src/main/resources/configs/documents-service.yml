@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: documents-service
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/documentsdb
+    username: documents
+    password: documents
+
+storage:
+  local:
+    base-path: ./data/docs
+
+sign:
+  enabled: true
+  key-alias: demo
+
+server:
+  port: 0

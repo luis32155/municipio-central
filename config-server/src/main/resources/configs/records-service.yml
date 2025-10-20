@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: records-service
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/recordsdb
+    username: records
+    password: records
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+server:
+  port: 0
